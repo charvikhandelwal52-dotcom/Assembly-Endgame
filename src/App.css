@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #262626;
+  color: white;
+}
+main {
+  margin-top: 5vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3vh;
+}
+
+.lose-message {
+  font-size: 2.5rem;
+  color: crimson;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+header {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 2vh;
+}
+
+header > p {
+  color: #8e8e8e;
+}
+
+header > h2 {
+  color: lightyellow;
+  font-weight: 500;
+}
+
+.status-sec {
+  height: 10vh;
+  width: 33vw;
+  max-width: 33vw;
+  color: #f9f4da;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.9vh;
+  border-radius: 0.3rem;
+  margin-block: 1vh;
+}
+.status-sec p {
+  font-size: 1.4rem;
+  font-weight: 900;
+}
+.status-sec p.farewell-msg {
+  background-color: #7a5ea7;
+  border: 1px dashed #323232;
+  font-style: italic;
+  font-weight: 400;
+}
+.status-sec span {
+  font-size: 1rem;
+}
+.language-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3vw;
+  max-width: 30vw;
+  justify-content: center;
+  margin-block: 4vh;
+}
+.chip {
+  padding: 0.8vh 1vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.2rem;
+}
+.word {
+  display: flex;
+  justify-content: center;
+}
+.word span {
+  background-color: #323232;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 6.2vh;
+  width: 6.2vh;
+  border-bottom: 0.3vh #f9f4da solid;
+  margin: 0.2vh;
+  color: white;
+  font-size: 1.5rem;
+}
+
+.word span.missed-letter {
+  color: red;
+}
+
+span.chip.lost {
+  background-color: #323232;
+  opacity: 0.2;
+}
+.keyboard {
+  margin-block: 4vh;
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 38vw;
+  justify-content: center;
+  gap: 0.7vh;
+}
+.keyboard button {
+  background-color: #fcba29;
+  height: 6vh;
+  width: 6vh;
+  border-radius: 0.5rem;
+  color: black;
+  font-size: 1.2rem;
+  border: 0.1vh solid #d7d7d7;
+}
+.new-game {
+  height: 5vh;
+  width: 15vw;
+  padding: 2vh;
+  border: 0.1vh solid #d7d7d7;
+  border-radius: 0.4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1rem;
+  background-color: #11b5e5;
+}
+
+.keyboard > button.correct {
+  background-color: #10a95b;
+}
+
+.keyboard > button.wrong {
+  background-color: #ec5d49;
+}
+
+.keyboard > button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
